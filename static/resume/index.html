@@ -244,7 +244,7 @@
 <section class="section">
   <h2 class="section-title">Professional Summary</h2>
   <div class="summary">
-    AI / Agentic Engineer with 10+ years building products, delivery pipelines and engineering teams. On the team behind Origin, GRVTY's geospatial intelligence analytics platform, took agentic workflows from 0 to 5 delivered in 3 months, delivered 8 Model Context Protocol (MCP) servers and cut lead time from code complete to users' hands from a week to 30 minutes. Founder and sole engineer of GitLaunch, a live deployment product whose MCP server gives AI agents 11 tools to deploy, verify and roll back releases. Former CTO and delivery coach; practices test-driven development, CI/CD and infrastructure as code.
+    AI / Agentic Engineer with 10+ years building products, delivery pipelines and engineering teams. On the team behind Origin, GRVTY's geospatial intelligence analytics platform, took agentic workflows from 0 to 5 delivered in 3 months, delivered 8 Model Context Protocol (MCP) servers and cut lead time from code complete to users' hands from a week to 30 minutes. Founder and sole engineer of GitLaunch, a live deployment product whose MCP server gives AI agents 11 tools to deploy, verify and roll back releases, monitored in production with Sentry. Former CTO and delivery coach; practices test-driven development, CI/CD and infrastructure as code.
   </div>
 </section>
 
@@ -263,10 +263,12 @@
     </div>
     <ul class="achievements">
       <li>Drove the team from 0 agentic workflows delivered in its first year to 5 delivered in 3 months</li>
-      <li>Delivered 8 Model Context Protocol (MCP) servers in TypeScript and Python connecting an LLM copilot to geospatial, maritime and satellite imagery data</li>
+      <li>Delivered 8 Model Context Protocol (MCP) servers in TypeScript and Python (FastMCP): built 4, integrated 2 and hardened 2 for Kubernetes, connecting an LLM copilot to geospatial, maritime and satellite imagery data</li>
+      <li>Designed the MCP bridge and registry in Python, Django and Langflow with pluggable SSO, API-key and bearer authentication, so new agent tools ship as configuration instead of UI changes</li>
       <li>Built a daily DevSecOps pipeline on Jenkins feeding DefectDojo, raising SAST cadence 7x and scanning 100% of built container images</li>
       <li>Moved 13 container images to DoD Iron Bank hardened bases</li>
-      <li>Replaced a manual weekly delivery process with an automated pipeline on Kubernetes (GKE) that runs in 30 minutes, with Helm and Argo CD GitOps delivery</li>
+      <li>Replaced a manual weekly delivery process with an automated pipeline on Google Cloud (Google Kubernetes Engine), then cut its run time from 2 hours to 30 minutes, with Helm and Argo CD GitOps delivery</li>
+      <li>Set up observability for the Kubernetes workloads with Google Cloud Monitoring and Cloud Logging, adding health endpoints to 2 MCP servers and a daily security-posture report across 4 scanners</li>
       <li>Cut mean time to recovery from 1-2 days to 10 minutes with a build-once, deploy-anywhere strategy and one-click rollback tooling, managing cloud infrastructure as code with Terraform</li>
     </ul>
   </div>
@@ -424,7 +426,7 @@
     </div>
     <div class="skill-category">
       <h4>DevOps & Architecture</h4>
-      <div class="skill-list">CI/CD Pipelines, DORA Metrics, Infrastructure as Code, Terraform, Clean Architecture, TDD/BDD, AWS, Google Cloud, Docker, Kubernetes,
+      <div class="skill-list">CI/CD Pipelines, DORA Metrics, Infrastructure as Code, Terraform, Observability (Google Cloud Monitoring and Logging, Sentry), Clean Architecture, TDD/BDD, AWS, Google Cloud, Docker, Kubernetes,
         Microservices
       </div>
     </div>

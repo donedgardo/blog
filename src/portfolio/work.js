@@ -1,15 +1,16 @@
 // Case studies shown on the home page and rendered at /work/<slug>/ by
 // src/templates/work.js (pages are created in gatsby-node.js).
 //
-// Everything here is public. The Origin entry is limited to what is already
-// on the public resume: no hostnames, repository names or finding counts.
+// Everything here is public. The current-role entry is limited to what is already
+// on the public resume: no client, product or security tool names, and no
+// hostnames, repository names or finding counts.
 
 const work = [
   {
-    slug: "agentic-delivery-at-origin",
+    slug: "agentic-delivery-geospatial-platform",
     name: "Agentic workflows and MCP servers for a geospatial intelligence platform",
     kind: "Current role",
-    org: "INVID, on the team behind Origin (GRVTY)",
+    org: "INVID, on a geospatial intelligence platform team",
     period: "Nov 2025 – Present",
     role: "Web Developer III / DevSecOps Specialist",
     summary:
@@ -33,21 +34,16 @@ const work = [
       { value: "1 week → 30 min", label: "lead time, code complete to users" },
       { value: "1–2 days → 10 min", label: "mean time to recovery" },
     ],
-    links: [
-      {
-        label: "Press: GRVTY and partners on Origin",
-        href: "https://spacenews.com/tech-firms-partner-up-to-push-intelligence-processing-closer-to-the-battlefield",
-      },
-    ],
+    links: [],
     problem: [
-      "Origin is GRVTY's geospatial intelligence analytics platform. When I joined, the team had not delivered an agentic workflow in its first year, a release took a manual week to reach users and security scans ran weekly.",
+      "The platform is a geospatial intelligence analytics product. When I joined, the team had not delivered an agentic workflow in its first year, a release took a manual week to reach users and security scans ran weekly.",
       "The work is for security-sector buyers and intelligence end users, so the details that can be shared here are limited to outcomes and architecture.",
     ],
     built: [
       "8 Model Context Protocol servers in TypeScript (Bun, Node.js) and Python (FastMCP): 4 built, 2 integrated and 2 hardened for Kubernetes. They connect an LLM copilot to NASA FIRMS, Esri ArcGIS, AIS maritime tracking, STAC satellite imagery, automatic target recognition and financial data.",
       "An MCP bridge and registry in Python, Django and Langflow with pluggable single sign-on, API-key and bearer authentication.",
       "A delivery pipeline on Jenkins and Google Kubernetes Engine that runs in 30 minutes, with GitOps delivery through Argo CD and Helm.",
-      "A daily DevSecOps pipeline: Fortify SAST, SonarQube, TruffleHog and Google Artifact Analysis feeding DefectDojo, with single sign-on across 5 platforms.",
+      "A daily DevSecOps pipeline: static analysis (SAST), code quality analysis, secret scanning and container image vulnerability scanning feeding one vulnerability management dashboard, with single sign-on across 5 platforms.",
     ],
     decisions: [
       {
@@ -64,7 +60,7 @@ const work = [
       },
       {
         title: "Hardened base images",
-        body: "13 container images moved to DoD Iron Bank hardened bases, which removes inherited vulnerabilities at the source instead of triaging them downstream.",
+        body: "13 container images moved to DoD-hardened base images, which removes inherited vulnerabilities at the source instead of triaging them downstream.",
       },
     ],
     results: [

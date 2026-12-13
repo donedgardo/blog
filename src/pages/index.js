@@ -65,8 +65,7 @@ const IndexPage = () => (
             I'm <strong>Edgardo Carreras</strong>, a software engineer with 10+
             years building products, delivery pipelines and engineering teams.
             Today I build agentic workflows, MCP servers and the CI/CD platform
-            for the team behind Origin, GRVTY's geospatial intelligence
-            analytics platform.
+            for the team behind a geospatial intelligence analytics platform.
           </p>
           <div className="pf-actions">
             <a className="pf-btn pf-btn-primary" href="#work">
@@ -187,8 +186,8 @@ const IndexPage = () => (
             <h3>Experience</h3>
             <ul className="pf-list">
               <li>
-                DevSecOps Specialist at INVID, on the GRVTY Origin team (2025 –
-                present)
+                DevSecOps Specialist at INVID, on a geospatial intelligence
+                platform team (2025 – present)
               </li>
               <li>
                 President of CarrerasDev: advised 5 client organizations on

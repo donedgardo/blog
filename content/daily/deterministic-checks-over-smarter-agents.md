@@ -1,10 +1,12 @@
 ---
 date: 2026-12-12T14:00:00.000Z
-title: "One engineer at SpaceXSI shipped over 3,000 PRs to production in a month. Her edge wasn't a smarter agent. It was more deterministic checks."
+title: "How one engineer shipped 3,000 PRs in a month"
 description: "Every time you correct an agent, ask whether that correction can become a check."
 category: daily
 rss: true
 ---
+
+One engineer at SpaceXSI shipped over 3,000 PRs to production in a month. Her edge wasn't a smarter agent. It was more deterministic checks.
 
 Lauren Tan from SpaceXSI's Grok Bot team shipped over 3,000 pull requests to production in one month. Her team shipped about 11,000, with a revert rate around 0.5%.
 
@@ -30,3 +32,6 @@ Every time you correct an agent, ask whether that correction can become a check.
 What's the last agent mistake you turned into one?
 
 Source: [https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine](https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine)
+
+Yours,
+Ed

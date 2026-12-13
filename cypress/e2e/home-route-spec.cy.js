@@ -17,7 +17,7 @@ describe("home-route-spec.cy.js", () => {
 
   it("links every case study", () => {
     ;[
-      "agentic-delivery-at-origin",
+      "agentic-delivery-geospatial-platform",
       "gitlaunch-mcp-server",
       "gitlaunch",
       "flexio-delivery-coaching",

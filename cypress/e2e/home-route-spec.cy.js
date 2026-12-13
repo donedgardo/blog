@@ -1,13 +1,6 @@
 describe("home-route-spec.cy.js", () => {
   beforeEach(() => {
-    // gatsby-plugin-offline registers a service worker. Once it takes control
-    // of the page, later visits in the same run fail under Cypress, so the
-    // tests load the page without it.
-    cy.visit("/", {
-      onBeforeLoad(win) {
-        delete win.navigator.__proto__.serviceWorker
-      },
-    })
+    cy.visit("/")
   })
 
   it("states the role in the headline", () => {

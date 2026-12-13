@@ -19,12 +19,7 @@ const pages = [
 describe("hydration", () => {
   pages.forEach(page => {
     it(`${page} hydrates without errors`, () => {
-      cy.visit(page, {
-        onBeforeLoad(win) {
-          // See home-route-spec.cy.js: load without the offline service worker.
-          delete win.navigator.__proto__.serviceWorker
-        },
-      })
+      cy.visit(page)
       // Hydration starts once the page scripts have loaded; give it time to
       // finish so a mismatch surfaces inside this test.
       cy.wait(1500)

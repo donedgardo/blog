@@ -22,6 +22,7 @@ principles for development teams in the AI era.
 | Landing and marketing pages | `src/pages/`                         | Coaching (`/coaching/`), newsletter signup, contact              |
 | Resume                      | `static/resume/`                     | Hand-written static HTML, served as is                           |
 | Resume with contact details | `resume/with-contact.html`           | Copy to send directly; not deployed or linked from the site      |
+| Resume PDF with contact     | `resume/EdgardoCarreras-Resume-2026.pdf` | Printed from `with-contact.html`; not deployed               |
 | End-to-end tests            | `cypress/e2e/`                       | Run against the production build in CI                           |
 
 Stack: Gatsby 4 · React 18 · MDX · styled-components · FlexSearch · Cypress · Netlify
